@@ -34,7 +34,7 @@
             "val": 9,
             "color": "#93c5fd",
             "type": "role",
-            "desc": "Deputy VP - Generative & Agentic AI. India's first air-gapped Agentic RAG platform. 22M+ users, 99.9% uptime."
+            "desc": "Deputy Vice President - AI Capability CoE (Apr 2023 - Present). Leads 30+ member team. 2 lacs+ monthly applications automated, ₹20 Cr+ AI investment, 120K daily GENie queries, 99.9% platform SLA."
         },
         {
             "id": "brane",
@@ -42,7 +42,7 @@
             "val": 8,
             "color": "#93c5fd",
             "type": "role",
-            "desc": "Analytics Delivery Head (Jan 22 - Apr 23). Led 45-member team. Healthcare AI, Fraud Detection, Ad-Tech."
+            "desc": "Analytics Delivery Head (Jan 2022 - Apr 2023). Led 45-member org across 6-8 concurrent healthcare, fintech, and ad-tech engagements."
         },
         {
             "id": "pixstory",
@@ -50,7 +50,7 @@
             "val": 8,
             "color": "#93c5fd",
             "type": "role",
-            "desc": "Head of Tech Architecture (Jan 19 - Jan 22). Built RecSys (180% engagement boost). 100K+ users."
+            "desc": "Head of Analytics (Jan 2019 - Jan 2022). Managed 8-10 member team. Interest-graph recsys (180% engagement lift), 1M+ posts processed, 100K+ active users."
         },
         {
             "id": "indian_express",
@@ -58,23 +58,31 @@
             "val": 8,
             "color": "#93c5fd",
             "type": "role",
-            "desc": "Chief Manager - BI (July 09 - Jan 19). ~10 years. Reduced detractors by 50% via text mining."
+            "desc": "Chief Manager - Business Intelligence & Analytics (Jul 2009 - Jan 2019). Centralized BI, churn forecasting, NLP text mining (50% reduction in churn detractors)."
         },
         {
-            "id": "axis",
-            "name": "Axis Bank",
+            "id": "axis_icici",
+            "name": "Axis Bank / ICICI Bank",
             "val": 6,
             "color": "#93c5fd",
             "type": "role",
-            "desc": "Sales Manager (Aug 2008 - Jul 2009). Managed 200 Cr+ disbursement."
+            "desc": "Sales Manager - Retail Banking & Consumer Financial Services (Jun 2006 - Jul 2009). Customer acquisition, credit products, credit operations, risk assessment, and transaction lifecycles."
         },
         {
-            "id": "icici",
-            "name": "ICICI Bank",
-            "val": 6,
-            "color": "#93c5fd",
-            "type": "role",
-            "desc": "Sales Manager (Jun 2006 - Aug 2008). Franchise network, 60 Cr+ portfolio."
+            "id": "enterprise_ai_arch",
+            "name": "Enterprise AI Architecture",
+            "val": 9,
+            "color": "#fbcfe8",
+            "type": "skill",
+            "desc": "Sovereign/on-premises AI, RAG and Agentic RAG, model serving and routing, secure private Azure AI tenant and hybrid architecture."
+        },
+        {
+            "id": "arch_to_prod",
+            "name": "Architecture-to-Production",
+            "val": 8,
+            "color": "#fbcfe8",
+            "type": "skill",
+            "desc": "Model selection, retrieval, inference latency, GPU capacity, evaluation, guardrails, observability, and production troubleshooting."
         },
         {
             "id": "agentic_ai",
@@ -82,7 +90,7 @@
             "val": 9,
             "color": "#fbcfe8",
             "type": "skill",
-            "desc": "LangGraph, LangChain, stateful multi-agent workflows, HITL, n8n.io (30+ production workflows)."
+            "desc": "LangGraph, LangChain, stateful workflows, intent decomposition, tool calling, sub-agent coordination, human approval, and traceability."
         },
         {
             "id": "sovereign_rag",
@@ -90,47 +98,47 @@
             "val": 9,
             "color": "#fbcfe8",
             "type": "skill",
-            "desc": "Air-gapped, on-premise RAG. Zero third-party data exposure. Faithfulness: 0.90, Relevancy: 0.94."
+            "desc": "Air-gapped, on-premises Generative AI and RAG platform with design authority across retrieval, serving, orchestration, security controls, and enterprise integration."
         },
         {
-            "id": "enterprise_cai",
-            "name": "Enterprise Conversational AI",
+            "id": "azure_hybrid",
+            "name": "Private Azure AI & Hybrid",
             "val": 8,
             "color": "#fbcfe8",
             "type": "skill",
-            "desc": "High-scale voice/chat platforms. 22M+ users, 21M+ monthly transactions."
-        },
-        {
-            "id": "genai_arch",
-            "name": "Generative AI Architecture",
-            "val": 8,
-            "color": "#fbcfe8",
-            "type": "skill",
-            "desc": "vLLM (PagedAttention), Ray Serve, NVIDIA A40 GPUs, on-premise LLM deployment. 45+ enterprise components."
+            "desc": "Secure private Azure AI tenant and landing zone: private connectivity, identity and access boundaries, AI services, hybrid integration with on-premises GENie."
         },
         {
             "id": "llm_ops",
-            "name": "LLM Ops & Fine-Tuning",
-            "val": 7,
-            "color": "#fbcfe8",
-            "type": "skill",
-            "desc": "vLLM, Ray Serve, LoRA, PEFT, domain-adaptive fine-tuning on proprietary data. MLflow, Ragas, Airflow, Prometheus."
-        },
-        {
-            "id": "ai_strategy",
-            "name": "AI Strategy",
+            "name": "Platform & Engineering",
             "val": 8,
             "color": "#fbcfe8",
             "type": "skill",
-            "desc": "Board-approved AI roadmaps, multi-million dollar procurement, vendor evaluation (DXC, NVIDIA). Guest Faculty IIM Indore & ISB."
+            "desc": "vLLM, Ray Serve, Elasticsearch kNN, Ragas, MLflow, Python, FastAPI, Docker, Kubernetes, and NVIDIA GPU infrastructure."
         },
         {
-            "id": "vector_db",
-            "name": "Vector Search & Retrieval",
+            "id": "model_routing",
+            "name": "Model Serving & Routing",
             "val": 7,
             "color": "#fbcfe8",
             "type": "skill",
-            "desc": "Elasticsearch kNN, all-MiniLM-L6-v2 embeddings, semantic retrieval, contextual search."
+            "desc": "Policy-based model selection and routing using task type, context length, latency, and quality requirements via vLLM and Ray Serve."
+        },
+        {
+            "id": "ai_eval",
+            "name": "Evaluation & Guardrails",
+            "val": 7,
+            "color": "#fbcfe8",
+            "type": "skill",
+            "desc": "Groundedness, answer relevance, retrieval quality, safety, and controlled releases. Led a six-week model re-evaluation for complex multi-turn performance."
+        },
+        {
+            "id": "ai_strategy",
+            "name": "Leadership & Governance",
+            "val": 8,
+            "color": "#fbcfe8",
+            "type": "skill",
+            "desc": "AI roadmap, operating model, responsible AI, Risk/Legal/Compliance/Cyber alignment, vendor evaluation, procurement, commercial oversight. ISB Guest Faculty & IITM Pravartak."
         },
         {
             "id": "financial_risk",
@@ -138,62 +146,31 @@
             "val": 7,
             "color": "#fbcfe8",
             "type": "skill",
-            "desc": "Fraud detection, financial risk analytics, anomaly detection for fintech clients."
+            "desc": "Transaction-fraud detection, credit risk assessment, and analytics across regulated financial services and fintech engagements."
         },
         {
-            "id": "knowledge_graphs",
-            "name": "Knowledge Graphs",
-            "val": 7,
-            "color": "#fbcfe8",
-            "type": "skill"
-        },
-        {
-            "id": "llms",
-            "name": "Large Language Models",
+            "id": "genie_platform",
+            "name": "GENie Platform",
             "val": 8,
-            "color": "#fbcfe8",
-            "type": "skill",
-            "desc": "GPT-OSS 20B, Mistral 7B, Gemma 7B. Intelligent routing: Mistral (<500 tokens), GPT-OSS (24K context), Gemma (structured reasoning)."
-        },
-        {
-            "id": "ask_ila",
-            "name": "Ask ILA",
-            "val": 7,
             "color": "#a7f3d0",
             "type": "project",
-            "desc": "Sovereign conversational AI platform processing 21M+ monthly transactions. 22M+ users. 99.9% uptime."
+            "desc": "Sovereign, air-gapped Generative AI and RAG platform at SBI Card handling 120K daily queries with 99.9% platform SLA."
         },
         {
             "id": "agent_assist",
-            "name": "GenAI Agent Assist",
+            "name": "Live-Chat Agent Assist",
             "val": 7,
             "color": "#a7f3d0",
             "type": "project",
-            "desc": "Real-time AI co-pilot for customer care agents. 75+ FTE savings. Reduced Average Handle Time (AHT)."
+            "desc": "GENie-powered live-chat agent assist and customer-care copilot delivering 75+ FTE-equivalent live chat impact."
         },
         {
-            "id": "internal_gpt",
-            "name": "Internal GPT",
+            "id": "card_rec",
+            "name": "Card & Offer Recommendations",
             "val": 7,
             "color": "#a7f3d0",
             "type": "project",
-            "desc": "Secure, air-gapped internal GPT portal for engineers. Query codebases & API docs via natural language. Zero data exposure."
-        },
-        {
-            "id": "recsys",
-            "name": "RecSys Engine",
-            "val": 6,
-            "color": "#a7f3d0",
-            "type": "project",
-            "desc": "Custom ML-based recommendation engine at Pixstory. Achieved 180% engagement improvement."
-        },
-        {
-            "id": "offers_engine",
-            "name": "RAG Offers Engine",
-            "val": 7,
-            "color": "#a7f3d0",
-            "type": "project",
-            "desc": "RAG-powered personalised offers recommendation at SBI Card. Contributed to 400% growth in AI-driven bill payments."
+            "desc": "Card recommendation with explainable reason codes and contextual offer discovery contributing to 400% AI bill-payment growth."
         },
         {
             "id": "web_search",
@@ -201,7 +178,47 @@
             "val": 6,
             "color": "#a7f3d0",
             "type": "project",
-            "desc": "GenAI-powered semantic search revamp for SBICard.com. Replaced keyword search with intent-aware contextual retrieval."
+            "desc": "Semantic website search for SBI Card improving product discovery and self-service."
+        },
+        {
+            "id": "voice_automation",
+            "name": "Voice & Agentic Automation",
+            "val": 7,
+            "color": "#a7f3d0",
+            "type": "project",
+            "desc": "Dedupe agentic automation, onboarding voice AI agentic use case, and book EMI voice AI (2 lacs+ monthly applications automated)."
+        },
+        {
+            "id": "knowledge_assist",
+            "name": "Enterprise Knowledge Assistants",
+            "val": 6,
+            "color": "#a7f3d0",
+            "type": "project",
+            "desc": "Secure enterprise knowledge assistants integrated within SBI Card's governed sovereign AI ecosystem."
+        },
+        {
+            "id": "azure_landing_zone",
+            "name": "Private Azure AI Landing Zone",
+            "val": 7,
+            "color": "#a7f3d0",
+            "type": "project",
+            "desc": "Secure private Azure AI tenant and landing zone extending on-premises GENie through a governed hybrid-cloud model."
+        },
+        {
+            "id": "recsys",
+            "name": "RecSys Engine",
+            "val": 6,
+            "color": "#a7f3d0",
+            "type": "project",
+            "desc": "Interest-graph-based recommendation capability at Pixstory associated with a reported 180% increase in user engagement."
+        },
+        {
+            "id": "ai_portfolio",
+            "name": "AI Portfolio & Public Work",
+            "val": 7,
+            "color": "#a7f3d0",
+            "type": "project",
+            "desc": "Agentic AI Resume, AI Job Assistant Chrome extension, and 30+ production AI systems spanning Agentic RAG, PEFT/LoRA, and enterprise automation."
         }
     ],
     "links": [
@@ -212,38 +229,48 @@
         { "source": "experience", "target": "brane" },
         { "source": "experience", "target": "pixstory" },
         { "source": "experience", "target": "indian_express" },
-        { "source": "experience", "target": "axis" },
-        { "source": "experience", "target": "icici" },
+        { "source": "experience", "target": "axis_icici" },
+        { "source": "skills", "target": "enterprise_ai_arch" },
+        { "source": "skills", "target": "arch_to_prod" },
         { "source": "skills", "target": "agentic_ai" },
         { "source": "skills", "target": "sovereign_rag" },
-        { "source": "skills", "target": "enterprise_cai" },
-        { "source": "skills", "target": "genai_arch" },
+        { "source": "skills", "target": "azure_hybrid" },
         { "source": "skills", "target": "llm_ops" },
+        { "source": "skills", "target": "model_routing" },
+        { "source": "skills", "target": "ai_eval" },
         { "source": "skills", "target": "ai_strategy" },
-        { "source": "skills", "target": "vector_db" },
         { "source": "skills", "target": "financial_risk" },
-        { "source": "skills", "target": "knowledge_graphs" },
-        { "source": "skills", "target": "llms" },
-        { "source": "projects", "target": "ask_ila" },
+        { "source": "projects", "target": "genie_platform" },
         { "source": "projects", "target": "agent_assist" },
-        { "source": "projects", "target": "internal_gpt" },
-        { "source": "projects", "target": "recsys" },
-        { "source": "projects", "target": "offers_engine" },
+        { "source": "projects", "target": "card_rec" },
         { "source": "projects", "target": "web_search" },
-        { "source": "sbi", "target": "ask_ila" },
+        { "source": "projects", "target": "voice_automation" },
+        { "source": "projects", "target": "knowledge_assist" },
+        { "source": "projects", "target": "azure_landing_zone" },
+        { "source": "projects", "target": "recsys" },
+        { "source": "projects", "target": "ai_portfolio" },
+        { "source": "sbi", "target": "genie_platform" },
         { "source": "sbi", "target": "agent_assist" },
-        { "source": "sbi", "target": "internal_gpt" },
-        { "source": "sbi", "target": "offers_engine" },
+        { "source": "sbi", "target": "card_rec" },
         { "source": "sbi", "target": "web_search" },
-        { "source": "sbi", "target": "genai_arch" },
+        { "source": "sbi", "target": "voice_automation" },
+        { "source": "sbi", "target": "knowledge_assist" },
+        { "source": "sbi", "target": "azure_landing_zone" },
+        { "source": "sbi", "target": "enterprise_ai_arch" },
+        { "source": "sbi", "target": "arch_to_prod" },
         { "source": "sbi", "target": "agentic_ai" },
         { "source": "sbi", "target": "sovereign_rag" },
+        { "source": "sbi", "target": "azure_hybrid" },
         { "source": "sbi", "target": "llm_ops" },
+        { "source": "sbi", "target": "model_routing" },
+        { "source": "sbi", "target": "ai_eval" },
         { "source": "sbi", "target": "ai_strategy" },
-        { "source": "pixstory", "target": "recsys" },
         { "source": "brane", "target": "financial_risk" },
-        { "source": "sovereign_rag", "target": "vector_db" },
-        { "source": "sovereign_rag", "target": "llms" },
-        { "source": "agentic_ai", "target": "llm_ops" }
+        { "source": "pixstory", "target": "recsys" },
+        { "source": "sovereign_rag", "target": "genie_platform" },
+        { "source": "azure_hybrid", "target": "azure_landing_zone" },
+        { "source": "agentic_ai", "target": "llm_ops" },
+        { "source": "model_routing", "target": "llm_ops" },
+        { "source": "arch_to_prod", "target": "ai_eval" }
     ]
 }

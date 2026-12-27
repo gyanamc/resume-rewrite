@@ -9,7 +9,7 @@ import ReactGA from "react-ga4";
 const App = () => {
   const [activeNode, setActiveNode] = useState(null);
   const [messages, setMessages] = useState([
-    { sender: 'bot', text: "Hello! I am Kumar's AI Digital Twin. I run on a Hybrid Architecture (Gemini Pro + OpenAI Backup) to ensure 100% uptime.\n\nAsk me about his Agentic AI experience or specific projects!" }
+    { sender: 'bot', text: "Hello! I am Kumar Gyanam's AI Digital Twin — **AI Capability CoE Leader** across Enterprise AI Platforms, Sovereign Generative AI, and Agentic AI.\n\nAsk me about his leadership at SBI Card, GENie, the private Azure AI landing zone, or specific use cases!" }
   ]);
   const [isTyping, setIsTyping] = useState(false);
 
@@ -62,7 +62,7 @@ const App = () => {
               case 'download_resume':
                 const link = document.createElement('a');
                 link.href = '/resume.pdf';
-                link.download = 'Kumar_Gyanam_Resume.pdf';
+                link.download = 'Kumar_Gyanam_AI_CoE_Leader.pdf';
                 link.click();
                 break;
             }
@@ -102,18 +102,18 @@ const App = () => {
 
     // 2. Keyword matching
     if (lowerInput.includes('experience') || lowerInput.includes('work')) {
-      return { text: "I have extensive experience at SBI Card, Brane Group, Pixstory, and The Indian Express. Which role interests you?", nodeId: 'experience' };
+      return { text: "I bring 20 years of experience across SBI Card (DVP - AI Capability CoE), Brane Group, Pixstory, The Indian Express, and Axis/ICICI Bank. Which role interests you?", nodeId: 'experience' };
     }
     if (lowerInput.includes('skill') || lowerInput.includes('tech')) {
-      return { text: "My stack includes Conversational AI, RAG, n8n, Python, and more. Asking about a specific one will highlight it.", nodeId: 'skills' };
+      return { text: "My expertise covers Enterprise AI Architecture, Sovereign RAG, Agentic AI (LangGraph, LangChain), vLLM, Ray Serve, Elasticsearch kNN, Ragas, MLflow, Python, FastAPI, Docker, Kubernetes, NVIDIA GPUs, and private Azure AI hybrid architecture.", nodeId: 'skills' };
     }
     if (lowerInput.includes('project')) {
-      return { text: "I've built systems like Ask ILA (21M+ txns) and RCA Agents. Ask about 'Ask ILA' to see details.", nodeId: 'projects' };
+      return { text: "I've led initiatives like the GENie sovereign AI platform (120K daily queries), private Azure AI landing zone, live-chat agent assist (75+ FTE impact), voice AI agentic automation, and explainable card recommendations.", nodeId: 'projects' };
     }
 
     // 3. Fallback
     return {
-      text: "I am accessing my knowledge graph. Try asking about 'Python', 'Experience', or specific projects like 'Ask ILA'. (Tip: Enter an API Key for full AI mode!)",
+      text: "I am accessing my knowledge graph. Try asking about 'Experience', 'Agentic AI', 'GENie Platform', or 'Private Azure AI Landing Zone'. (Tip: Enter an API Key for full AI mode!)",
       nodeId: null
     };
   };
@@ -131,7 +131,7 @@ const App = () => {
           onClick={() => {
             const link = document.createElement('a');
             link.href = '/resume.pdf';
-            link.download = 'Kumar_Gyanam_Resume.pdf';
+            link.download = 'Kumar_Gyanam_AI_CoE_Leader.pdf';
             link.click();
           }}
           className="group relative px-6 py-3 bg-gradient-to-r from-emerald-500 via-cyan-500 to-blue-500 rounded-xl font-semibold text-white shadow-2xl hover:shadow-emerald-500/50 transition-all duration-300 hover:scale-105 active:scale-95 animate-pulse"
@@ -151,7 +151,7 @@ const App = () => {
 
       <div className="absolute top-4 left-4 z-10 pointer-events-none">
         <h1 className="text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-cyan-400">Kumar Gyanam</h1>
-        <p className="text-sm text-slate-400">Deputy Vice President - Gen AI Leader</p>
+        <p className="text-sm text-slate-400">Deputy Vice President - AI Capability CoE</p>
       </div>
 
       <ChatInterface messages={messages} onSendMessage={handleSendMessage} isTyping={isTyping} isAIEnabled={true} />
